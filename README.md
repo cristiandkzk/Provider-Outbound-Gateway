@@ -1,5 +1,10 @@
 # Provider Outbound Gateway
 
+> Parte de [Safe Automation Control Plane](https://github.com/cristiandkzk/Safe-Automation-Control-Plane).
+> Este componente se encarga de ejecutar llamadas externas de forma segura.
+> Puede combinarse con [AI Routing Decision Engine](https://github.com/cristiandkzk/ai-routing-decision-engine-)
+> para validar decisiones antes de ejecutar.
+
 Patron de arquitectura para centralizar llamadas salientes a APIs externas:
 Meta, Instagram, MercadoLibre, Shopify, Tiendanube, MercadoPago, SendGrid,
 OCR, pasarelas de pago, proveedores de email o cualquier integracion externa.
